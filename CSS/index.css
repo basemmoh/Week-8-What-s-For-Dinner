@@ -1,0 +1,87 @@
+:root {
+  --main-color: #fe4723;
+}
+.bg-main-color {
+  background-color: var(--main-color);
+}
+.main-border-color {
+  border-color: var(--main-color) !important;
+}
+.main-color {
+  color: var(--main-color);
+}
+.body-bg {
+  background-color: #fff9eb;
+}
+.w-40 {
+  width: 40px;
+}
+.h-400{
+  max-height: 400px;
+}
+.w-90 {
+  width: 90%;
+}
+.my-navbar-toggler {
+  border: none;
+  background-color: white;
+}
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+.nav-icon:hover {
+  color: var(--main-color);
+  cursor: pointer;
+}
+.top-30 {
+  top: 30px;
+}
+.left-30 {
+  left: 30px;
+}
+.bottom-30 {
+  bottom: 30px;
+}
+.transform-30 {
+  transform: translateX(-2%);
+}
+.bg-icon {
+  background-color:#FFEDD4;
+}
+.bg-icon:hover{
+    background-color: #ffd6a7;
+    cursor: pointer;
+}
+.nav-link{
+    color: gray;
+}
+.nav-link:hover{
+    color: black;
+    border: none;
+}
+.nav-tabs .nav-link.active{
+    color: var(--main-color);
+    border: none;
+    border-bottom: 2px solid var(--main-color);
+} 
+.refresh-btn{
+  color: var(--main-color);
+  background-image: linear-gradient(to right, #FF6800,#FB2C36);
+  transition: transform 0.3s;
+}
+.refresh-btn:hover{
+  background-image: linear-gradient(to right, #F44600,#E70009);
+  transform: scale(1.08);
+}
+.calories-color{
+  background-color: #FFEDD4;
+}
+.nutrition-bg{
+  background-color: #F9FAFB;
+}
+.tips-check-bg{
+  background-color: #E17100;
+}
+.dark-red{
+  color: #9F0712;
+}

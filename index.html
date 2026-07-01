@@ -1,0 +1,574 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A random choice for food" />
+    <title>What's For Dinner</title>
+    <link rel="shortcut icon" href="images/favicon.png" type="image/x-icon" />
+    <link rel="stylesheet" href="CSS/bootstrap.min.css" />
+    <link rel="stylesheet" href="CSS/all.min.css" />
+    <link rel="stylesheet" href="CSS/index.min.css" />
+  </head>
+  <body>
+    <!-- Start of NavBar -->
+    <nav class="navbar navbar-expand-md border-bottom">
+      <div class="container-xl container-fluid-lg">
+        <div class="d-flex gap-3">
+          <span
+            class="text-white border p-2 bg-main-color main-border-color rounded-circle"
+          >
+            <i class="fa-solid fa-utensils fa-lg"></i>
+          </span>
+          <div>
+            <h5 class="m-0 fw-bold">What's For Dinner</h5>
+            <p class="m-0 text-secondary">Your daily meal inspiration</p>
+          </div>
+        </div>
+        <button
+          class="navbar-toggler my-navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span
+            ><i class="fa-solid fa-bars nav-icon fa-bookmark mx-2"></i
+          ></span>
+        </button>
+        <div
+          class="collapse navbar-collapse justify-content-end"
+          id="navbarSupportedContent"
+        >
+          <div class="nav-borderbtm d-md-none"></div>
+
+          <div>
+            <ul class="navbar-nav my-3">
+              <li class="my-2 nav-icon">
+                <span class="text-secondary"
+                  ><i
+                    class="fa-solid fa-lg nav-icon fa-bookmark mx-2"
+                  ></i></span
+                ><span class="d-md-none">Saved Recipes </span>
+              </li>
+              <li class="my-2 nav-icon">
+                <span class="text-secondary"
+                  ><i
+                    class="fa-solid fa-lg nav-icon fa-clock-rotate-left mx-2"
+                  ></i> </span
+                ><span class="d-md-none">Recent </span>
+              </li>
+              <li class="my-2 nav-icon">
+                <span class="text-secondary"
+                  ><i class="fa-solid fa-lg nav-icon fa-gear mx-2"></i> </span
+                ><span class="d-md-none">Settings </span>
+              </li>
+              <li class="nav-icon">
+                <div class="inner d-flex">
+                  <div class="w-40 mx-2">
+                    <img
+                      src="images/Avatar.jpg"
+                      class="img-fluid border border-2 border-warning rounded-circle"
+                      alt="avatar"
+                    />
+                  </div>
+                  <span class="d-md-none my-2">Profile </span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <!-- End of NavBar -->
+
+    <main>
+      <section class="body-bg">
+        <div class="container py-5 overflow-hidden">
+          <div class="row min-vh-100" id="page">
+            <!-- <div class="col-lg-5">
+              <div class="inner position-relative">
+                <img
+                  src="images/Chicken Tikka Masala.jpg"
+                  class="w-100 vh-100 rounded-start-4 object-fit-cover"
+                  alt="chicken tikka"
+                />
+                <div
+                  class="position-absolute bg-white top-30 left-30 rounded-5 px-3 py-1 d-flex gap-1"
+                >
+                  <span
+                    ><i
+                      class="fa-solid fa-star"
+                      style="color: rgb(255, 212, 59)"
+                    ></i
+                  ></span>
+                  <p class="text-secondary">
+                    <span class="fw-bold text-black">4.7</span> (389 reviews)
+                  </p>
+                </div>
+                <div
+                  class="position-absolute bg-white d-flex left-30 bottom-30 rounded-4 justify-content-between w-90 px-5 py-4"
+                >
+                  <div class="text-center">
+                    <span
+                      ><i
+                        class="fa-solid fa-clock fa-lg"
+                        style="color: #fe4723"
+                      ></i
+                    ></span>
+                    <p class="m-0 text-secondary">Prep Time</p>
+                    <p class="m-0 fw-bold">20 min</p>
+                  </div>
+                  <div class="text-center">
+                    <span
+                      ><i
+                        class="fa-solid fa-fire-burner fa-lg"
+                        style="color: #fb2c36"
+                      ></i
+                    ></span>
+                    <p class="m-0 text-secondary">Cook Time</p>
+                    <p class="m-0 fw-bold">30 min</p>
+                  </div>
+                  <div class="text-center">
+                    <span
+                      ><i
+                        class="fa-solid fa-users fa-lg"
+                        style="color: #2b7fff"
+                      ></i
+                    ></span>
+                    <p class="m-0 text-secondary">Servings</p>
+                    <p class="m-0 fw-bold">4 people</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              class="col-lg-7 p-4 bg-white rounded-end-4 transform-30 overflow-hidden h-100 overflow-y-auto"
+            >
+              <div class="d-flex gap-3">
+                <p
+                  class="border bg-success-subtle bg-opacity-25 text-success px-2 rounded-5"
+                >
+                  Intermediate
+                </p>
+                <p
+                  class="border bg-primary-subtle bg-opacity-25 text-primary px-2 rounded-5"
+                >
+                  Asian
+                </p>
+              </div>
+              <div class="d-flex justify-content-between">
+                <h2 class="fw-bold">Chicken Tikka Masala</h2>
+                <div>
+                  <span class="border p-2 rounded-3 bg-icon"
+                    ><i class="fa-solid main-color fa-bookmark mx-2"></i
+                  ></span>
+                  <span class="border p-2 rounded-3 bg-icon"
+                    ><i class="fa-solid main-color fa-share-nodes mx-2"></i
+                  ></span>
+                </div>
+              </div>
+              <p class="text-secondary">
+                Rich and creamy Indian curry with tender chicken pieces
+              </p>
+              <div
+                class="d-flex border-start border-4 rounded-3 border-danger bg-danger-subtle bg-opacity-25 p-3 gap-3"
+              >
+                <span class="align-content-center"
+                  ><i
+                    class="fa-solid fa-triangle-exclamation fa-lg"
+                    style="color: rgb(250, 45, 55)"
+                  ></i
+                ></span>
+                <div>
+                  <p class="m-0 dark-red fw-semibold">
+                    Extended Preparation Time
+                  </p>
+                  <p class="m-0 text-danger">
+                    This recipe requires more than 45 minutes to prepare. Plan
+                    accordingly!
+                  </p>
+                </div>
+              </div>
+              <ul
+                class="nav nav-tabs pt-5 pb-3 justify-content-around"
+                id="myTab"
+                role="tablist"
+              >
+                <li class="nav-item" role="presentation">
+                  <button
+                    class="nav-link active"
+                    id="Ingredients-tab"
+                    data-bs-toggle="tab"
+                    data-bs-target="#Ingredients-tab-pane"
+                    type="button"
+                    role="tab"
+                    aria-controls="Ingredients-tab-pane"
+                    aria-selected="true"
+                  >
+                    <span><i class="fa-solid fa-list-check"></i></span>
+                    Ingredients
+                  </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                  <button
+                    class="nav-link"
+                    id="Instructions-tab"
+                    data-bs-toggle="tab"
+                    data-bs-target="#Instructions-tab-pane"
+                    type="button"
+                    role="tab"
+                    aria-controls="Instructions-tab-pane"
+                    aria-selected="false"
+                  >
+                    <span><i class="fa-solid fa-book-open"></i></span>
+                    Instructions
+                  </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                  <button
+                    class="nav-link"
+                    id="Nutrition-tab"
+                    data-bs-toggle="tab"
+                    data-bs-target="#Nutrition-tab-pane"
+                    type="button"
+                    role="tab"
+                    aria-controls="Nutrition-tab-pane"
+                    aria-selected="false"
+                  >
+                    <span><i class="fa-solid fa-chart-pie"></i></span>
+                    Nutrition
+                  </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                  <button
+                    class="nav-link"
+                    id="Tips-tab"
+                    data-bs-toggle="tab"
+                    data-bs-target="#Tips-tab-pane"
+                    type="button"
+                    role="tab"
+                    aria-controls="Tips-tab-pane"
+                    aria-selected="false"
+                  >
+                    <span><i class="fa-solid fa-lightbulb"></i></span>
+                    Chef's Tips
+                  </button>
+                </li>
+              </ul>
+              <div class="tab-content" id="myTabContent">
+                <div
+                  class="tab-pane fade show active"
+                  id="Ingredients-tab-pane"
+                  role="tabpanel"
+                  aria-labelledby="Ingredients-tab"
+                  tabindex="0"
+                >
+                  <div
+                    class="p-4 rounded-4 overflow-y-auto overflow-hidden h-400"
+                  >
+                    <div class="inner body-bg p-3 rounded-4">
+                      <p class="text-secondary">
+                        <span
+                          class="bg-main-color p-1 rounded-circle text-white mx-2"
+                          >1</span
+                        >
+                        600g chicken breast, cubed
+                      </p>
+                      <p class="text-secondary">
+                        <span
+                          class="bg-main-color p-1 rounded-circle text-white mx-2"
+                          >2</span
+                        >
+                        1 cup plain yogurt
+                      </p>
+                      <p class="text-secondary">
+                        <span
+                          class="bg-main-color p-1 rounded-circle text-white mx-2"
+                          >3</span
+                        >
+                        2 tablespoons tikka masala paste
+                      </p>
+                      <p class="text-secondary">
+                        <span
+                          class="bg-main-color p-1 rounded-circle text-white mx-2"
+                          >4</span
+                        >
+                        400ml coconut cream
+                      </p>
+                      <p class="text-secondary">
+                        <span
+                          class="bg-main-color p-1 rounded-circle text-white mx-2"
+                          >5</span
+                        >
+                        1 onion, diced
+                      </p>
+                      <p class="text-secondary">
+                        <span
+                          class="bg-main-color p-1 rounded-circle text-white mx-2"
+                          >6</span
+                        >
+                        4 cloves garlic, minced
+                      </p>
+                      <p class="text-secondary">
+                        <span
+                          class="bg-main-color p-1 rounded-circle text-white mx-2"
+                          >7</span
+                        >
+                        2 tablespoons ginger, grated
+                      </p>
+                      <p class="text-secondary">
+                        <span
+                          class="bg-main-color p-1 rounded-circle text-white mx-2"
+                          >8</span
+                        >
+                        400g canned tomatoes
+                      </p>
+                      <p class="text-secondary">
+                        <span
+                          class="bg-main-color p-1 rounded-circle text-white mx-2"
+                          >9</span
+                        >
+                        Fresh cilantro for garnish
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  class="tab-pane fade"
+                  id="Instructions-tab-pane"
+                  role="tabpanel"
+                  aria-labelledby="Instructions-tab"
+                  tabindex="0"
+                >
+                  <div class="py-5 overflow-y-auto overflow-hidden h-400">
+                    <div class="inner rounded-4">
+                      <p class="text-secondary py-3">
+                        <span
+                          class="bg-main-color p-3 rounded-4 text-white mx-2"
+                          >1</span
+                        >
+                        Marinate chicken in half the yogurt and 1 tablespoon
+                        tikka paste for at least 30 minutes.
+                      </p>
+                      <p class="text-secondary py-3">
+                        <span
+                          class="bg-main-color p-3 rounded-4 text-white mx-2"
+                          >2</span
+                        >
+                        Heat oil in a large pan, cook marinated chicken until
+                        browned. Remove and set aside.
+                      </p>
+                      <p class="text-secondary py-3">
+                        <span
+                          class="bg-main-color p-3 rounded-4 text-white mx-2"
+                          >3</span
+                        >
+                        In the same pan, sauté onion until soft. Add garlic and
+                        ginger, cook for 1 minute.
+                      </p>
+                      <p class="text-secondary py-3">
+                        <span
+                          class="bg-main-color p-3 rounded-4 text-white mx-2"
+                          >4</span
+                        >
+                        Add remaining tikka paste and canned tomatoes. Simmer
+                        for 10 minutes.
+                      </p>
+                      <p class="text-secondary py-3">
+                        <span
+                          class="bg-main-color p-3 rounded-4 text-white mx-2"
+                          >5</span
+                        >
+                        Stir in coconut cream and remaining yogurt. Add chicken
+                        back to the pan.
+                      </p>
+                      <p class="text-secondary py-3">
+                        <span
+                          class="bg-main-color p-3 rounded-4 text-white mx-2"
+                          >6</span
+                        >
+                        Simmer for 15 minutes until sauce thickens. Garnish with
+                        cilantro and serve with rice.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  class="tab-pane fade"
+                  id="Nutrition-tab-pane"
+                  role="tabpanel"
+                  aria-labelledby="Nutrition-tab"
+                  tabindex="0"
+                >
+                  <div class="overflow-y-auto overflow-hidden h-400">
+                    <div class="row pt-5 pb-3 justify-content-between">
+                      <div class="col-12 pb-3 col-md-6">
+                        <div
+                          class="inner d-flex justify-content-between nutrition-bg p-3 rounded-3"
+                        >
+                          <div class="d-flex gap-3 rounded-3">
+                            <span class="p-2 rounded-3 calories-color"
+                              ><i
+                                class="fa-solid fa-fire"
+                                style="color: rgb(250, 45, 55)"
+                              ></i
+                            ></span>
+                            <p class="text-secondary">Calories</p>
+                          </div>
+                          <p class="fw-bold fs-5">450 kcal</p>
+                        </div>
+                      </div>
+                      <div class="col-12 pb-3 col-md-6">
+                        <div
+                          class="inner d-flex justify-content-between nutrition-bg p-3 rounded-3"
+                        >
+                          <div class="d-flex gap-3 rounded-3">
+                            <span class="p-2 rounded-3 bg-primary bg-opacity-25"
+                              ><i
+                                class="fa-solid fa-dumbbell"
+                                style="color: rgb(43, 127, 255)"
+                              ></i
+                            ></span>
+                            <p class="text-secondary">Protein</p>
+                          </div>
+                          <p class="fw-bold fs-5">38g</p>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="row pb-3 justify-content-between">
+                      <div class="col-12 pb-3 col-md-6">
+                        <div
+                          class="inner d-flex justify-content-between nutrition-bg p-3 rounded-3"
+                        >
+                          <div class="d-flex gap-3 rounded-3">
+                            <span class="p-2 rounded-3 bg-warning bg-opacity-25"
+                              ><i
+                                class="fa-solid fa-wheat-awn"
+                                style="color: #d08700"
+                              ></i
+                            ></span>
+                            <p class="text-secondary">Carbohydrates</p>
+                          </div>
+                          <p class="fw-bold fs-5">32g</p>
+                        </div>
+                      </div>
+                      <div class="col-12 pb-3 col-md-6">
+                        <div
+                          class="inner d-flex justify-content-between nutrition-bg p-3 rounded-3"
+                        >
+                          <div class="d-flex gap-3 rounded-3">
+                            <span class="p-2 rounded-3 bg-danger bg-opacity-25"
+                              ><i
+                                class="fa-solid fa-droplet"
+                                style="color: rgb(250, 45, 55)"
+                              ></i
+                            ></span>
+                            <p class="text-secondary">Fat</p>
+                          </div>
+                          <p class="fw-bold fs-5">20g</p>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="row pb-3 justify-content-between">
+                      <div class="col-12 pb-3 col-md-6">
+                        <div
+                          class="inner d-flex justify-content-between nutrition-bg p-3 rounded-3"
+                        >
+                          <div class="d-flex gap-3 rounded-3">
+                            <span class="p-2 rounded-3 bg-success bg-opacity-25"
+                              ><i
+                                class="fa-solid fa-seedling"
+                                style="color: #00a63e"
+                              ></i
+                            ></span>
+                            <p class="text-secondary">Fiber</p>
+                          </div>
+                          <p class="fw-bold fs-5">4g</p>
+                        </div>
+                      </div>
+                      <div class="col-12 pb-3 col-md-6">
+                        <div
+                          class="inner d-flex justify-content-between nutrition-bg p-3 rounded-3"
+                        >
+                          <div class="d-flex gap-3 rounded-3">
+                            <span
+                              class="p-2 rounded-3 bg-danger-subtle bg-opacity-50"
+                              ><i
+                                class="fa-solid fa-cube"
+                                style="color: #e60076"
+                              ></i
+                            ></span>
+                            <p class="text-secondary">Sodium</p>
+                          </div>
+                          <p class="fw-bold fs-5">780mg</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  class="tab-pane fade"
+                  id="Tips-tab-pane"
+                  role="tabpanel"
+                  aria-labelledby="Tips-tab"
+                  tabindex="0"
+                >
+                  <div class="p-3">
+                    <div
+                      class="body-bg d-flex gap-3 border-start border-3 border-warning rounded-4 p-3"
+                    >
+                      <span class="tips-check-bg text-white rounded-circle"
+                        ><i class="fa-solid fa-check fa-xs"></i
+                      ></span>
+                      <p>Drain excess fat from beef for healthier tacos</p>
+                    </div>
+                  </div>
+                  <div class="p-3">
+                    <div
+                      class="body-bg d-flex gap-3 border-start border-3 border-warning rounded-4 p-3"
+                    >
+                      <span class="tips-check-bg text-white rounded-circle"
+                        ><i class="fa-solid fa-check fa-xs"></i
+                      ></span>
+                      <p>Warm shells in oven for better texture</p>
+                    </div>
+                  </div>
+                  <div class="p-3">
+                    <div
+                      class="body-bg d-flex gap-3 border-start border-3 border-warning rounded-4 p-3"
+                    >
+                      <span class="tips-check-bg text-white rounded-circle"
+                        ><i class="fa-solid fa-check fa-xs"></i
+                      ></span>
+                      <p>Prepare all toppings before cooking beef</p>
+                    </div>
+                  </div>
+                  <div class="p-3">
+                    <div
+                      class="body-bg d-flex gap-3 border-start border-3 border-warning rounded-4 p-3"
+                    >
+                      <span class="tips-check-bg text-white rounded-circle"
+                        ><i class="fa-solid fa-check fa-xs"></i
+                      ></span>
+                      <p>Use ground turkey for a lighter option</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="border-bottom border-1 py-2"></div>
+              <button class="btn refresh-btn text-white p-3 m-3 rounded-4">
+                <span><i class="fa-solid fa-arrows-rotate"></i></span>
+                Try Another Recipe
+              </button>
+            </div> -->
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/index.js"></script>
+  </body>
+</html>
